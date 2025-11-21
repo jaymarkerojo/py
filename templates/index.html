@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Add Student — School v1.0</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Add Student</h1>
+    <nav>
+      <a href="/students">View Students</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card camera-card">
+      <video id="video" autoplay playsinline></video>
+      <canvas id="canvas" width="320" height="240" style="display:none;"></canvas>
+      <div class="controls">
+        <button id="captureBtn">Capture</button>
+        <button id="retakeBtn" style="display:none">Retake</button>
+      </div>
+      <div class="preview">
+        <img id="previewImg" alt="preview" />
+      </div>
+    </div>
+
+    <div class="card form-card">
+      <h2>Student Info</h2>
+      <label>ID No
+        <input id="idno" type="text" placeholder="e.g. 0001" />
+      </label>
+      <label>Lastname
+        <input id="lastname" type="text" />
+      </label>
+      <label>Firstname
+        <input id="firstname" type="text" />
+      </label>
+      <label>Course
+        <input id="course" type="text" />
+      </label>
+      <label>Level
+        <input id="level" type="text" placeholder="e.g. 2" />
+      </label>
+      <button id="saveBtn" class="primary">Save</button>
+    </div>
+  </main>
+
+  <script src="/static/addStudent.js"></script>
+</body>
+</html>

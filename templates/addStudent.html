@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>School v1.0 — Students</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>School v1.0 — Students</h1>
+    </header>
+    <h1>Students</h1>
+    <nav> <a href="/templates/index.html">Add New Student</a> </nav>
+    <main class="container">
+        <section class="left">
+            <div class="card camera-card"> <video id="video" autoplay playsinline></video> <canvas id="canvas"
+                    width="320" height="240" style="display:none;"></canvas>
+                <div class="controls"> <button id="captureBtn">Capture</button> <button id="retakeBtn"
+                        style="display:none">Retake</button> </div>
+                <div class="preview"> <img id="previewImg" alt="preview" /> </div>
+            </div>
+            <div class="card form-card">
+                <h2>Student Info</h2> <label>ID No <input id="idno" type="text" placeholder="e.g. 0001" /> </label>
+                <label>Lastname <input id="lastname" type="text" /> </label> <label>Firstname <input id="firstname"
+                        type="text" /> </label> <label>Course <input id="course" type="text" /> </label> <label>Level
+                    <input id="level" type="text" placeholder="e.g. 2" /> </label> <button id="saveBtn"
+                    class="primary">Save</button>
+            </div>
+        </section>
+        <section class="right">
+            <div class="card list-card">
+                <h2>Students</h2>
+                <table id="studentsTable">
+                    <thead>
+                        <tr>
+                            <th>Photo</th>
+                            <th>IDNO</th>
+                            <th>Name</th>
+                            <th>Course</th>
+                            <th>Level</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
